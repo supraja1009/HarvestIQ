@@ -1,51 +1,24 @@
-# HarvestIQ Phase 1: Data Foundation and Market Analytics
+# HarvestIQ Data Validation
 
-## 1. Project Overview
+## Project Overview
+This project validates monthly transaction data using Python and Pandas.
 
-HarvestIQ is a data engineering and market analytics project designed to build a reliable data foundation and generate meaningful business insights using Python and modern data processing tools.
+## Validation Features
+- Column-level validation rules
+- Missing value checks
+- Date format validation
+- Numeric value validation
+- Duplicate transaction detection
+- Test row detection
+- Validation error reporting
 
-## 2. Project Objectives
+## Reports Generated
+1. column_validation_results.csv
+2. duplicate_rows.csv
+3. test_rows.csv
+4. validation_errors.csv
 
-- Set up a Python development environment.
-- Process and analyze structured datasets.
-- Perform data cleaning and validation.
-- Store and query data using DuckDB.
-- Generate meaningful market analytics.
-
-## 3. Technologies Used
-
-- Python 3.11+
-- DuckDB
-- Pandas
-- Polars
-- Pandera
-- GitHub
-- VS Code
-
-## 4. Project Structure
-
-- data: Stores datasets.
-- notebooks: Contains Jupyter notebooks.
-- src: Contains Python source code.
-- tests: Contains testing files.
-- reports: Stores project reports.
-
-## 5. Phase 1 Deliverables
-
-- Python environment setup.
-- Required library installation.
-- Repository creation.
-- Data foundation setup.
-- Data validation environment.
-
-## 6. Installation
-
-Clone the repository and install dependencies:
+## How to Run
 
 ```bash
-pip install -r requirements.txt
-```
-
-## 7. Project Status
-
-Phase 1: Data Foundation and Market Analytics – In Progress.
+python pipeline/validate.py

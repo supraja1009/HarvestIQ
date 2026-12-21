@@ -1,0 +1,7 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,REJECT_PCT,TRUCK_NO
+KF11002,19-Feb-26,Buy,F1003,Muniyappa Swamy,9861446634.0,Sugatur,Hybrid,Export,80.0,Crates,9.11,10936,Mulbagal point,20-02-2026,,,
+KF10800,01/02/26,PUR,F1330,Narayanaswamy Gowda,9950963686.0,Chintamani,Saaho,Second,150.0,Crates,97.87,1468,Kolar yard,01-02-2026,rejected 2 crates,2,
+KF11004,06/02/26,Buy,F1200,Shivanna Reddy,9836587193.0,Malur,Local,Export,20.0,Crates,122.16,2443,Kolar yard,08-02-2026,,,
+KF10838,07-02-2026,PUR,F1275,Lakshmamma Reddy,9232014017.0,Shidlaghatta,Local,C,10.0,Crates,3.84,577,Mulbagal point,2026-02-15,rain,10,
+KF11132,01-02-2026,Sale,,FreshCart (modern trade),,,1057,C,480.0,Crates,3.98,28624,Azadpur,,cracked,0,KA07XXXX
+KF11156,11-02-2026,Dispatch,D01,Delhi Azadpur - Malik & Co,,,Hybrid,3rd,12000.0,Kg,57.87,46297,Hosur,14-02-2026,,5,KA07XXXX

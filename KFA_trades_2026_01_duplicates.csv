@@ -1,0 +1,6 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,REJECT_PCT,TRUCK_NO
+KF10634,15-01-2026,PUR,F1337,Chikkanna Gowda,,Narasapura,Arka Rakshak,C,30.0,Crates,42.38,1271,Srinivaspur point,16-Jan-26,rain,0,
+KF10618,17-Jan-26,Purchase,F1172,Anjinappa Reddy,,Shidlaghatta,Local,Gola,200.0,Crates,44.08,8815,Mulbagal point,2026-01-18,sorted at yard,,
+KF10555,2026-01-01,Purchase,F1196,Nagaraj Reddy,9940909430.0,Bangarpet,HYBRID,Gola,1200.0,Kg,3.13,3752,Srinivaspur point,09-01-2026,rejected 2 crates,2,
+KF10611,22-01-2026,Purchase,F1396,Srinivas M,9914358033.0,Mulbagal,NATI,B,2250.0,Kg,5.28,11874,,2026-01-23,rain,,
+KF10765,09-01-2026,Dispatch,H01,FreshCart (modern trade),,,Local,Second,2400.0,Kg,82.52,13203,Hosur,10-Jan-26,,10,

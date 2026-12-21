@@ -1,0 +1,20 @@
+VALIDATION_RULES = {
+    "TXN_NO": "Must not be empty; identify duplicate transaction numbers",
+    "TXN_DATE": "Must be a valid date within the reporting period",
+    "TYPE": "Must be a recognised purchase or sale transaction type",
+    "PARTY_CODE": "Must follow the agreed party-code format when provided",
+    "PARTY_NAME": "Must not be empty",
+    "MOBILE": "Must follow the agreed mobile number format when provided",
+    "VILLAGE": "Must not be empty for farmer purchases",
+    "VARIETY": "Must be a recognised tomato variety",
+    "GRADE": "Must be a recognised tomato grade",
+    "QTY": "Must be numeric and greater than zero",
+    "UNIT": "Must be Kg, Qtl or Crates",
+    "RATE": "Must be numeric and greater than zero",
+    "AMOUNT": "Must be numeric and greater than zero",
+    "MARKET": "Must contain a valid market or destination",
+    "PAY_DATE": "Must be a valid date when provided",
+    "REMARKS": "Must contain text when provided",
+    "REJECT_PCT": "Must follow the agreed rejection format; ambiguous values require review",
+    "TRUCK_NO": "Must follow the agreed truck number format when provided"
+}

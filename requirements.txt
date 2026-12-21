@@ -1,5 +1,1 @@
-duckdb
-pandas
-polars
-pandera
-jupyter
+pandas>=2.0.0

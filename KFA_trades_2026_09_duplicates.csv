@@ -1,0 +1,6 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,REJECT_PCT,TRUCK_NO
+KF15017,2026-09-22,Dispatch,K01,Kolar APMC - Sri Balaji Traders,,,Local,Gola,160.0,Crates,10.59,25418,Hosur,22-09-2026,rejected 2 crates,0,KA07XXXX
+KF14574,21-09-2026,Purchase,F1077,Krishnappa Shetty,9438000634.0,Narasapura,Local,C,150.0,Crates,10.53,23692,Kolar yard,21-Sep-26,rejected 2 crates,5%,
+KF14419,16/09/26,Purchase,F1398,Manjunath M,,Shidlaghatta,Local,First,20.0,Crates,325.06,6501,Kolar yard,2026-09-18,sorted at yard,,
+KF14641,30-09-2026,PUR,F1241,Nagaraj M,9652308230.0,Sugatur,Hybrid,3rd,6.0,Qtl,136.15,5446,,30-09-2026,sorted at yard,5%,
+KF14582,20-Sep-26,PUR,F1016,Gowramma M,9247566427.0,Bangarpet,Nati,Sauce,450.0,Kg,10.18,45830,Kolar yard,2026-10-02,rain,8 pct,

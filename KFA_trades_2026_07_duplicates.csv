@@ -1,0 +1,7 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,REJECT_PCT,TRUCK_NO
+KF13105,2-Jul-26,PUR,F1321,Chikkanna Reddy,9538521974.0,Mulbagal,NATI,First,10.0,Crates,414.98,4150,Srinivaspur point,14/07/26,crate deposit,,
+KF13516,12/07/26,Purchase,F1416,Lakshmamma K,9799860405.0,Mulbagal,Saaho,Gola,150.0,Kg,11.15,1673,Kolar yard,13-07-2026,rain,8 pct,
+KF13477,25-07-2026,PUR,F1308,Chikkanna Reddy,9421842691.0,Sugatur,Nati,Gola,10.0,Crates,167.39,1674,Kolar yard,26-07-2026,,,
+KF13745,2026-07-24,Dispatch,K01,Chennai Koyambedu agent,,,HYBRID,Export,320.0,Crates,485.02,155205,Kolar,26-07-2026,sorted at yard,5%,
+KF13368,7-Jul-26,Purchase,F1322,Nagaraj M,9381038893.0,Vemgal,Desi,Sauce,900.0,Kg,1230.0,11027,Kolar yard,07-07-2026,,5,
+KF13185,16-07-2026,Purchase,F1222,Gowramma Gowda,9387234481.0,Bangarpet,Desi,C,200.0,Crates,184.66,36931,Kolar yard,16-07-2026,cracked,8 pct,
