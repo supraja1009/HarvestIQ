@@ -6,30 +6,32 @@ Status: Preliminary Validation Completed – Final Review Pending
 
 1. Dataset Overview
 
-- Total sheet rows: 671
-- Completely blank rows: 2
-- Non-blank transaction IDs: 669
+- Total rows: 622 (including header)
+- Total records: 621
+- Blank Transaction IDs: 0
 
-2. Blank Cell Validation
+2. Duplicate ID Validation
 
-Column| Field| Blank Cells
-B| Transaction Date| 2
-C| Transaction Type| 2
-D| Farmer Code| 29
-E| Farmer Name| 2
-F| Farmer Mobile| 188
-G| Market| 112
-H| Variety| 2
-I| Grade| 2
-J| Quantity| 2
-K| Unit| 2
-L| Rate| 2
-M| Amount| 2
-N| Location| 130
-O| Pay Date| 49
-P| Remarks| 240
-Q| Rejection %| 159
-R| Truck Number| 613
+Description| Count
+Duplicate IDs| 6
+Duplicate Rows| 12
+Exact Duplicate IDs| 3
+Different Data IDs| 3
+Rows Requiring Review| 6
+
+Different Data IDs:
+
+- KF14133 (Rows 75, 504)
+- KF14306 (Rows 94, 271)
+- KF13854 (Rows 110, 524)
+
+Exact Duplicate IDs:
+
+- KF14031 (Rows 115, 243)
+- KF14097 (Rows 207, 326)
+- KF14067 (Rows 297, 299)
+
+No source rows were deleted.
 
 3. Rejection Validation
 
@@ -43,25 +45,10 @@ Crates| 143
 Qtl| 65
 Total| 314
 
-These are potential mismatches requiring business review, not confirmed errors.
+These are potential mismatches under BRD thresholds, not confirmed errors.
 
-5. Duplicate ID Review
-
-- Duplicate Transaction IDs: 4
-- Duplicate rows: 8
-- Extra duplicate entries: 4
-- Different-data duplicate IDs: 0
-- No source rows deleted.
-
-Duplicate IDs:
-
-- KF15017
-- KF14574
-- KF14641
-- KF14582
-
-6. Final Status
+5. Final Status
 
 Preliminary Validation Completed – Final Review Pending
 
-Blank rows, missing fields, duplicate IDs, and potential unit-rate mismatches require appropriate review. Original source records have not been altered.
+Different-data duplicate IDs and potential unit-rate mismatches require business review. Original source data has not been altered.
