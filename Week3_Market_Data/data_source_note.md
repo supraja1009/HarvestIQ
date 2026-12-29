@@ -47,10 +47,10 @@ Each calendar date in the date range was checked separately against the
 records for each selected market. A date is classified as missing when
 no matching record is present for that market in the downloaded dataset.
 
-  Market              Available dates   Missing dates   Calendar dates checked
-  ----------------- ----------------- --------------- ------------------------
-  Chintamani APMC                 152             213                      365
-  Kolar APMC                      311              54                      365
+| Market | Available dates | Missing dates | Calendar dates checked |
+|---|---:|---:|---:|
+| Chintamani APMC | 152 | 213 | 365 |
+| Kolar APMC | 311 | 54 | 365 |
 
 ### 4.1 Chintamani APMC -- Missing Dates (213)
 
